@@ -1,0 +1,156 @@
+#Vamos a trabajar con indices
+
+indices empiezan a partir de [0] siempre 
+
+Metodo INDEX() //Nos da el indice de un caracter
+
+buscador de textos
+ej:
+mitexto = "hola"
+mitexto.index("o") //Busca el caracter "o" en donde le determinamos
+
+AHORA PARA BUSCAR EL INDICE:
+mitexto = "hola"
+mitexto.index[3]  //nos muestra el valor de la ubicacion de ese indice
+
+Como buscar si hay mas caracteres:
+
+parametros para index
+
+resultado = mitexto("a", 5) //El 5 le dice desde donde empezar a buscarlo
+
+resultado = mitexto("a", 5, 10) //el 10 le indica hasta donde debe buscar (busca uno menos del numero indicado)
+
+
+
+EXTRAER SUB-STRINGS:
+
+//extrae porciones de textos
+
+texto= "ABCDEFGHIJKLMN"
+
+fragmento = texto[2:10:2]  //seria la que guarde nuestro fragmento (indica que debe extraer desde el caracter 2 hasta el 10 sin incluirlo) //el tercer factor dice cada cuantos caracteres extraer
+
+
+.upper //pasa todo a mayusculas
+
+.lower //pasa todo a minusculas
+
+.split // separalo en partes (para lista)
+
+.join //unir temas usando separadores
+
+.find //encontrar un sub STRINGS
+
+.replace //nos deja reemplazar por otro strings
+
+//PROPIEDADES DE STRINGS
+son inmutables y concatenables
+
+
+
+LISTAS:
+
+secuencia ordenada de objetos, su contenido puede ser cualquier dato y una combinacion
+
+su estructura es:
+lista = []
+
+//se puede indexar, separar
+
+Imprimir tipo de dato:
+
+
+print(type(mi_lista))  //te dice el tipo de contenido
+
+len(mi_lista) //Nos dice el largo de la lista osea su contenido
+
+
+
+
+nombrelista.append('remplazar') //append agrega a la lista
+
+nombrelista.pop  //Elimina contenido de la lista, si no le decimos que indice elimina el ultinmo elemento
+
+//ordenar las LISTAS
+lista= ['g','o','b','m','c']
+
+lista.sort( )  //Ordena automaticamente la lista
+
+
+lista.reverse() //da vuelta la lista
+
+
+
+DICCIONARIOS:
+
+diccionario son colecciones de pares y lleva un valor y una clave (No se pueden repetir CLAVES, valores si)
+como escribirlo:
+mi_dic = {
+    c1:'valor1' //Primer elemento del diccionario
+    c2: 'valor2'
+    c3: 'valor3'
+}
+
+Interacturar con diccionario:
+resultado = diccionario['c1']  //Imprimir el valor mediante la clave
+
+guardar informacion de clientes
+
+cliente = {
+    'nombre':'juan',
+    'apellido':'Fuentes',
+    'peso': 88
+}
+
+
+dic = {'c1': [10,20,30]  //guardar mas valores dentro de un diccionario
+        'c2':{'s1':100, 's2':200}
+
+}
+
+Buscar contenido de diccionario dentro de un diccionario:
+
+print(dic['c3']['s2'])
+
+
+
+Agregar una nueva clave y su valor
+dic[3] = 'new content '
+
+
+
+TUPLAS: 
+Las tuplas no son mutables, ocupan menos espacio de memoria, son para almacenar datos a prueba de modificaciones
+
+se escriben asi:
+
+mi_tupla = (1,2,3,4) //Funcionan de forma casi identica que las listas
+
+
+LOS SETS en python: solo se guardan valores unicos, no se ordenan por indices, y son inmutables
+
+como declararlos: se crean con una palabra reservada llamada SETS
+
+variabel = set((1,2,3,4,5))
+
+
+
+
+BOOLEANOS:
+
+son asignar los valores de TRUE o FALSE
+
+>  mayor que
+< Menor que
+>=  mayor o igual
+<= Menor o igual
+== Igual que
+!= Diferente que
+
+O con palabras:
+
+5 in mi_lista  // 5 esta en mi lista
+5 not in mi_lista //5 no esta en mi lista
+
+
